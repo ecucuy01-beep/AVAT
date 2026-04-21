@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avat | Intelligent Home Automation — North Carolina</title>
+    <meta name="description" content="Avat designs and installs luxury smart home automation across North Carolina. Lighting, audio, theater, security, and climate — seamlessly integrated.">
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Avat | Intelligent Home Automation">
+    <meta property="og:description" content="Seamless automation. Intuitive control. Crafted for the most discerning homes in North Carolina.">
+    <meta property="og:image" content="og-image.png">
+    <meta property="og:url" content="https://avathome.com">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Avat | Intelligent Home Automation">
+    <meta name="twitter:description" content="Luxury smart home automation across North Carolina.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232997ff'/%3E%3Cpath d='M8 16L14 10V14H24V18H14V22L8 16Z' fill='white'/%3E%3C/svg%3E">
+    <meta name="theme-color" content="#000000">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=SF+Pro+Display:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                    <rect width="32" height="32" rx="8" fill="currentColor"/>
+                    <path d="M8 16L14 10V14H24V18H14V22L8 16Z" fill="white"/>
+                </svg>
+                <span>AVAT</span>
+            </a>
+            <div class="nav-links">
+                <a href="#solutions">Solutions</a>
+                <a href="#experience">Experience</a>
+                <a href="#spaces">Spaces</a>
+                <a href="#about">About</a>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode">
+                    <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="12" cy="12" r="5"/>
+                        <line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                        <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                    </svg>
+                    <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                    </svg>
+                </button>
+                <a href="#contact" class="nav-cta">Get Started</a>
+            </div>
+            <button class="theme-toggle theme-toggle-mobile" id="themeToggleMobile" aria-label="Toggle light/dark mode">
+                <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <circle cx="12" cy="12" r="5"/>
+                    <line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                    <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                </svg>
+                <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                </svg>
+            </button>
+            <button class="nav-menu-btn" id="menuBtn" aria-label="Menu">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#solutions">Solutions</a>
+        <a href="#experience">Experience</a>
+        <a href="#spaces">Spaces</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="nav-cta">Get Started</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+        </div>
+
+        <!-- 3D Spinning Parallax Object -->
+        <div class="hero-orb-wrapper" id="heroOrb">
+            <div class="hero-orb">
+                <div class="orb-ring orb-ring-1"></div>
+                <div class="orb-ring orb-ring-2"></div>
+                <div class="orb-ring orb-ring-3"></div>
+                <div class="orb-core"></div>
+                <div class="orb-glow"></div>
+                <!-- Orbiting dots -->
+                <div class="orb-dot orb-dot-1"></div>
+                <div class="orb-dot orb-dot-2"></div>
+                <div class="orb-dot orb-dot-3"></div>
+            </div>
+            <!-- Floating particles around the orb -->
+            <div class="orb-particles">
+                <span class="particle" style="--i:0"></span>
+                <span class="particle" style="--i:1"></span>
+                <span class="particle" style="--i:2"></span>
+                <span class="particle" style="--i:3"></span>
+                <span class="particle" style="--i:4"></span>
+                <span class="particle" style="--i:5"></span>
+                <span class="particle" style="--i:6"></span>
+                <span class="particle" style="--i:7"></span>
+            </div>
+        </div>
+
+        <div class="hero-content">
+            <p class="hero-eyebrow scroll-reveal">The Future of Living</p>
+            <h1 class="hero-title scroll-reveal">
+                Your home.<br>
+                <span class="text-gradient">Reimagined.</span>
+            </h1>
+            <p class="hero-subtitle scroll-reveal">
+                Seamless automation. Intuitive control. Crafted for the most discerning homes in North Carolina.
+            </p>
+            <div class="hero-actions scroll-reveal">
+                <a href="#contact" class="btn btn-primary">Schedule a Consultation</a>
+                <a href="#experience" class="btn btn-ghost">
+                    Watch the Film
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path d="M3 2L13 8L3 14V2Z" fill="currentColor"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Marquee Ticker -->
+    <section class="ticker">
+        <div class="ticker-track">
+            <div class="ticker-content">
+                <a href="https://www.snapone.com/" target="_blank" rel="noopener">Snap One</a><span class="ticker-dot"></span>
+                <a href="https://www.control4.com/" target="_blank" rel="noopener">Control4</a><span class="ticker-dot"></span>
+                <a href="https://www.triadspeakers.com/" target="_blank" rel="noopener">Triad Speakers</a><span class="ticker-dot"></span>
+                <a href="https://www.lutron.com/" target="_blank" rel="noopener">Lutron</a><span class="ticker-dot"></span>
+                <a href="https://www.clarashades.com/" target="_blank" rel="noopener">Clara Shades</a><span class="ticker-dot"></span>
+                <a href="https://electronics.sony.com/" target="_blank" rel="noopener">Sony</a><span class="ticker-dot"></span>
+                <a href="https://www.snapone.com/" target="_blank" rel="noopener">Snap One</a><span class="ticker-dot"></span>
+                <a href="https://www.control4.com/" target="_blank" rel="noopener">Control4</a><span class="ticker-dot"></span>
+                <a href="https://www.triadspeakers.com/" target="_blank" rel="noopener">Triad Speakers</a><span class="ticker-dot"></span>
+                <a href="https://www.lutron.com/" target="_blank" rel="noopener">Lutron</a><span class="ticker-dot"></span>
+                <a href="https://www.clarashades.com/" target="_blank" rel="noopener">Clara Shades</a><span class="ticker-dot"></span>
+                <a href="https://electronics.sony.com/" target="_blank" rel="noopener">Sony</a><span class="ticker-dot"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section class="section section-dark" id="solutions">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <p class="section-eyebrow">Integrated Solutions</p>
+                <h2 class="section-title">Every detail,<br><span class="text-gradient">orchestrated.</span></h2>
+                <p class="section-subtitle">One unified ecosystem that learns, adapts, and anticipates — so your home feels effortless.</p>
+            </div>
+            <div class="solutions-grid">
+                <div class="solution-card scroll-reveal" data-delay="0">
+                    <div class="solution-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="1.5"/>
+                            <circle cx="24" cy="24" r="6" fill="currentColor"/>
+                            <line x1="24" y1="6" x2="24" y2="12" stroke="currentColor" stroke-width="1.5"/>
+                            <line x1="24" y1="36" x2="24" y2="42" stroke="currentColor" stroke-width="1.5"/>
+                            <line x1="6" y1="24" x2="12" y2="24" stroke="currentColor" stroke-width="1.5"/>
+                            <line x1="36" y1="24" x2="42" y2="24" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <h3>Lighting Design</h3>
+                    <p>Tunable LED scenes that shift with circadian rhythms. Motorized shading that choreographs natural light throughout the day.</p>
+                </div>
+                <div class="solution-card scroll-reveal" data-delay="100">
+                    <div class="solution-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <rect x="8" y="12" width="32" height="24" rx="3" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M16 28V24L22 20L26 23L32 18V28H16Z" fill="currentColor" opacity="0.3"/>
+                            <circle cx="20" cy="20" r="2" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3>Home Theater</h3>
+                    <p>Reference-grade Dolby Atmos theaters. 8K projection, acoustic treatments, and immersive seating — designed to disappear.</p>
+                </div>
+                <div class="solution-card scroll-reveal" data-delay="200">
+                    <div class="solution-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <path d="M24 6C14 6 6 14 6 24C6 34 14 42 24 42" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            <path d="M24 14C19 14 14 19 14 24C14 29 19 34 24 34" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            <circle cx="24" cy="24" r="4" fill="currentColor"/>
+                            <path d="M28 24H42" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>Whole-Home Audio</h3>
+                    <p>Invisible speakers, distributed audio, and outdoor sound zones. Music follows you from room to room without a single visible speaker.</p>
+                </div>
+                <div class="solution-card scroll-reveal" data-delay="300">
+                    <div class="solution-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <rect x="12" y="6" width="24" height="36" rx="4" stroke="currentColor" stroke-width="1.5"/>
+                            <line x1="12" y1="12" x2="36" y2="12" stroke="currentColor" stroke-width="1.5"/>
+                            <line x1="12" y1="36" x2="36" y2="36" stroke="currentColor" stroke-width="1.5"/>
+                            <circle cx="24" cy="40" r="1.5" fill="currentColor"/>
+                            <rect x="18" y="18" width="12" height="12" rx="2" fill="currentColor" opacity="0.2"/>
+                        </svg>
+                    </div>
+                    <h3>Climate Control</h3>
+                    <p>Zoned HVAC with intelligent scheduling. Your home maintains the perfect temperature — room by room, season by season.</p>
+                </div>
+                <div class="solution-card scroll-reveal" data-delay="400">
+                    <div class="solution-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <path d="M24 8L6 20V40H18V28H30V40H42V20L24 8Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                            <circle cx="24" cy="20" r="4" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M20 20L24 24L28 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>Security & Access</h3>
+                    <p>AI-powered cameras, biometric entry, and real-time monitoring. Total security that never compromises the aesthetic of your home.</p>
+                </div>
+                <div class="solution-card scroll-reveal" data-delay="500">
+                    <div class="solution-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <path d="M8 32C8 32 14 20 24 20C34 20 40 32 40 32" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            <circle cx="24" cy="20" r="6" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M18 36H30" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            <path d="M14 40H34" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>Network Infrastructure</h3>
+                    <p>Enterprise-grade Wi-Fi 6E mesh. Fiber backbone, managed switches, and dedicated VLANs for every subsystem in your home.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Horizontal Scroll / Parallax Experience -->
+    <section class="section section-experience" id="experience">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <p class="section-eyebrow">The Avat Experience</p>
+                <h2 class="section-title">Intelligence that<br><span class="text-gradient">feels natural.</span></h2>
+            </div>
+        </div>
+        <div class="experience-panels">
+            <div class="experience-panel scroll-reveal">
+                <div class="experience-panel-visual">
+                    <div class="experience-mockup mockup-morning">
+                        <div class="mockup-time">6:30 AM</div>
+                        <div class="mockup-label">Good Morning</div>
+                        <div class="mockup-items">
+                            <div class="mockup-item"><span class="dot dot-warm"></span> Lights warming to 2700K</div>
+                            <div class="mockup-item"><span class="dot dot-blue"></span> Shades rising slowly</div>
+                            <div class="mockup-item"><span class="dot dot-green"></span> Coffee brewing</div>
+                            <div class="mockup-item"><span class="dot dot-purple"></span> Morning playlist starting</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="experience-panel-content">
+                    <h3>Wake</h3>
+                    <p>Your home gently wakes before you do. Shades rise with the sun, lights warm gradually, and your morning routine begins automatically — no alarms, no switches.</p>
+                </div>
+            </div>
+            <div class="experience-panel scroll-reveal">
+                <div class="experience-panel-visual">
+                    <div class="experience-mockup mockup-entertain">
+                        <div class="mockup-time">7:00 PM</div>
+                        <div class="mockup-label">Entertain Mode</div>
+                        <div class="mockup-items">
+                            <div class="mockup-item"><span class="dot dot-warm"></span> Ambient lighting at 40%</div>
+                            <div class="mockup-item"><span class="dot dot-blue"></span> Patio speakers active</div>
+                            <div class="mockup-item"><span class="dot dot-green"></span> Climate set to 72&deg;</div>
+                            <div class="mockup-item"><span class="dot dot-purple"></span> Doorbell camera live</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="experience-panel-content">
+                    <h3>Entertain</h3>
+                    <p>One tap transforms your space. Lighting sets the mood, music flows through every zone, and the climate adjusts — your home becomes the perfect host.</p>
+                </div>
+            </div>
+            <div class="experience-panel scroll-reveal">
+                <div class="experience-panel-visual">
+                    <div class="experience-mockup mockup-night">
+                        <div class="mockup-time">10:30 PM</div>
+                        <div class="mockup-label">Goodnight</div>
+                        <div class="mockup-items">
+                            <div class="mockup-item"><span class="dot dot-warm"></span> All lights dimming</div>
+                            <div class="mockup-item"><span class="dot dot-blue"></span> Doors locked & armed</div>
+                            <div class="mockup-item"><span class="dot dot-green"></span> Climate to sleep mode</div>
+                            <div class="mockup-item"><span class="dot dot-purple"></span> Cameras on perimeter</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="experience-panel-content">
+                    <h3>Rest</h3>
+                    <p>Say goodnight once. Every door locks, lights fade, the thermostat drops to your sleep temperature, and security arms itself. Peace of mind, simplified.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Big Statement / Parallax Text -->
+    <section class="section section-statement">
+        <div class="container">
+            <h2 class="statement-text scroll-reveal-words">
+                We don't just install technology. We design homes that think, respond, and adapt — so you never have to.
+            </h2>
+        </div>
+    </section>
+
+    <!-- Spaces / Gallery -->
+    <section class="section" id="spaces">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <p class="section-eyebrow">Featured Spaces</p>
+                <h2 class="section-title">Crafted across<br><span class="text-gradient">North Carolina.</span></h2>
+                <p class="section-subtitle">From the Blue Ridge Mountains to the Outer Banks — we've designed intelligent homes in the Tar Heel State's most stunning locations.</p>
+            </div>
+            <div class="spaces-grid">
+                <div class="space-card space-card-large scroll-reveal">
+                    <div class="space-card-bg" style="background: linear-gradient(135deg, rgba(26,26,46,0.3) 0%, rgba(0,0,0,0.85) 100%), url('https://static.wixstatic.com/media/734d7a_5a2472eef4af4cb98efe607af116a06c~mv2.png/v1/fill/w_1200,h_800,al_c,q_85/kitchen.png'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="space-card-content">
+                        <span class="space-tag">Residential</span>
+                        <h3>Lake Norman Estate</h3>
+                        <p>12,000 sq ft lakefront estate with 42 automated zones, invisible audio, and complete security integration.</p>
+                        <span class="space-location">Charlotte, NC</span>
+                    </div>
+                </div>
+                <div class="space-card scroll-reveal" data-delay="100">
+                    <div class="space-card-bg" style="background: linear-gradient(135deg, rgba(15,15,35,0.4) 0%, rgba(0,0,0,0.85) 100%), url('https://static.wixstatic.com/media/734d7a_2f8baeae6ac14e30865f09ee156806bd~mv2.png/v1/fill/w_800,h_600,al_c,q_85/hometheater.png'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="space-card-content">
+                        <span class="space-tag">Home Theater</span>
+                        <h3>Private Cinema</h3>
+                        <p>Dolby Atmos 9.4.6 theater with 4K laser projection.</p>
+                        <span class="space-location">Raleigh, NC</span>
+                    </div>
+                </div>
+                <div class="space-card scroll-reveal" data-delay="200">
+                    <div class="space-card-bg" style="background: linear-gradient(135deg, rgba(26,42,26,0.5) 0%, rgba(0,0,0,0.85) 100%), url('https://static.wixstatic.com/media/734d7a_4a7c3f2d2cd245e3b8cff20201c76856~mv2.jpg/v1/fill/w_800,h_600,al_c,q_85/outdoor.jpg'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="space-card-content">
+                        <span class="space-tag">Mountain Retreat</span>
+                        <h3>Blue Ridge Smart Cabin</h3>
+                        <p>Off-grid automation with solar integration and remote access.</p>
+                        <span class="space-location">Asheville, NC</span>
+                    </div>
+                </div>
+                <div class="space-card scroll-reveal" data-delay="100">
+                    <div class="space-card-bg" style="background: linear-gradient(135deg, rgba(42,26,10,0.5) 0%, rgba(0,0,0,0.85) 100%), url('https://static.wixstatic.com/media/734d7a_a908563d390f4aea94b193decc40166d~mv2.jpg/v1/fill/w_800,h_600,al_c,q_85/network.jpg'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="space-card-content">
+                        <span class="space-tag">New Construction</span>
+                        <h3>Contemporary Farmhouse</h3>
+                        <p>Pre-wired smart home with 200+ automated devices.</p>
+                        <span class="space-location">Durham, NC</span>
+                    </div>
+                </div>
+                <div class="space-card scroll-reveal" data-delay="200">
+                    <div class="space-card-bg" style="background: linear-gradient(135deg, rgba(10,26,42,0.5) 0%, rgba(0,0,0,0.85) 100%), url('https://static.wixstatic.com/media/734d7a_f879bc16cf264f3ca2476bc4d5145f75~mv2.jpg/v1/fill/w_800,h_600,al_c,q_85/shades.jpg'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="space-card-content">
+                        <span class="space-tag">Coastal</span>
+                        <h3>Oceanfront Penthouse</h3>
+                        <p>Hurricane-rated motorized shutters with full automation.</p>
+                        <span class="space-location">Wilmington, NC</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="section section-stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat scroll-reveal" data-delay="0">
+                    <span class="stat-number" data-target="500">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Homes Automated</span>
+                </div>
+                <div class="stat scroll-reveal" data-delay="100">
+                    <span class="stat-number" data-target="15">0</span>
+                    <span class="stat-label">Years in North Carolina</span>
+                </div>
+                <div class="stat scroll-reveal" data-delay="200">
+                    <span class="stat-number" data-target="50">0</span><span class="stat-suffix">k+</span>
+                    <span class="stat-label">Connected Devices</span>
+                </div>
+                <div class="stat scroll-reveal" data-delay="300">
+                    <span class="stat-number" data-target="99.9">0</span><span class="stat-suffix">%</span>
+                    <span class="stat-label">System Uptime</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Avat Section -->
+    <section class="section section-why" id="why">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <p class="section-eyebrow">Why Avat</p>
+                <h2 class="section-title">What sets us<br><span class="text-gradient">apart.</span></h2>
+            </div>
+            <div class="why-grid">
+                <div class="why-card scroll-reveal" data-delay="0">
+                    <div class="why-card-number">01</div>
+                    <div class="why-card-icon">
+                        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M20 4L4 12V28L20 36L36 28V12L20 4Z"/>
+                            <path d="M20 20L36 12M20 20V36M20 20L4 12"/>
+                        </svg>
+                    </div>
+                    <h3>Fully Custom Architecture</h3>
+                    <p>No cookie-cutter installs. Every system is designed from the ground up around your home's unique layout, your lifestyle, and how you actually live.</p>
+                </div>
+                <div class="why-card scroll-reveal" data-delay="100">
+                    <div class="why-card-number">02</div>
+                    <div class="why-card-icon">
+                        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="20" cy="20" r="16"/>
+                            <path d="M20 10V20L26 26"/>
+                        </svg>
+                    </div>
+                    <h3>White-Glove Service</h3>
+                    <p>A dedicated project manager from first consultation through final calibration. We don't disappear after install — we're a phone call away, forever.</p>
+                </div>
+                <div class="why-card scroll-reveal" data-delay="200">
+                    <div class="why-card-number">03</div>
+                    <div class="why-card-icon">
+                        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M20 4C11.2 4 4 11.2 4 20C4 28.8 11.2 36 20 36"/>
+                            <path d="M20 12C15.6 12 12 15.6 12 20C12 24.4 15.6 28 20 28"/>
+                            <circle cx="20" cy="20" r="3" fill="currentColor"/>
+                            <path d="M24 8L28 4M32 12L36 8"/>
+                        </svg>
+                    </div>
+                    <h3>Certified Dealer Network</h3>
+                    <p>Authorized dealer for Lutron, Savant, Control4, Crestron, Sonos, and Josh.ai. Factory-trained technicians with the highest certifications in the industry.</p>
+                </div>
+                <div class="why-card scroll-reveal" data-delay="300">
+                    <div class="why-card-number">04</div>
+                    <div class="why-card-icon">
+                        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M20 4L24 16H36L26 24L30 36L20 28L10 36L14 24L4 16H16L20 4Z"/>
+                        </svg>
+                    </div>
+                    <h3>Lifetime Support</h3>
+                    <p>24/7 remote monitoring, proactive firmware updates, and priority on-site service. Your system stays current and running flawlessly — year after year.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="section section-dark" id="about">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <p class="section-eyebrow">Our Process</p>
+                <h2 class="section-title">From vision to<br><span class="text-gradient">reality.</span></h2>
+            </div>
+            <div class="process-timeline">
+                <div class="process-step scroll-reveal" data-delay="0">
+                    <div class="process-number">01</div>
+                    <h3>Discover</h3>
+                    <p>We visit your home, understand your lifestyle, and learn how you want each space to feel. Every project starts with listening.</p>
+                </div>
+                <div class="process-step scroll-reveal" data-delay="150">
+                    <div class="process-number">02</div>
+                    <h3>Design</h3>
+                    <p>Our engineers create a comprehensive system blueprint — from network infrastructure to lighting scenes — tailored to your home.</p>
+                </div>
+                <div class="process-step scroll-reveal" data-delay="300">
+                    <div class="process-number">03</div>
+                    <h3>Install</h3>
+                    <p>Meticulous installation by our certified technicians. We coordinate with builders and designers to ensure invisible integration.</p>
+                </div>
+                <div class="process-step scroll-reveal" data-delay="450">
+                    <div class="process-number">04</div>
+                    <h3>Refine</h3>
+                    <p>We program, calibrate, and refine every scene and automation. Then we train you until the system feels second nature.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA / Contact Section -->
+    <section class="section section-cta" id="contact">
+        <div class="container">
+            <div class="cta-content scroll-reveal">
+                <p class="section-eyebrow">Start Your Project</p>
+                <h2 class="section-title">Ready to elevate<br><span class="text-gradient">your home?</span></h2>
+                <p class="section-subtitle">Schedule a private consultation at our Charlotte showroom or request a home visit anywhere in North Carolina.</p>
+                <form class="cta-form" id="contactForm">
+                    <!-- FormSubmit Configuration -->
+                    <input type="hidden" name="_subject" value="New Consultation Request from Avat">
+                    <input type="hidden" name="_captcha" value="false">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" name="First Name" placeholder="First Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" name="Last Name" placeholder="Last Name" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="email" name="Email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" name="Phone" placeholder="Phone Number">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <select name="Project Type" required>
+                            <option value="" disabled selected>Project Type</option>
+                            <option>New Construction</option>
+                            <option>Retrofit / Renovation</option>
+                            <option>Home Theater</option>
+                            <option>Lighting & Shading</option>
+                            <option>Whole-Home Automation</option>
+                            <option>Network Infrastructure</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="Message" placeholder="Tell us about your project..." rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Request Consultation</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <rect width="32" height="32" rx="8" fill="currentColor"/>
+                            <path d="M8 16L14 10V14H24V18H14V22L8 16Z" fill="white"/>
+                        </svg>
+                        <span>AVAT</span>
+                    </a>
+                    <p>Intelligent home automation designed and installed across North Carolina.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Solutions</h4>
+                    <a href="#solutions">Lighting Design</a>
+                    <a href="#solutions">Home Theater</a>
+                    <a href="#solutions">Whole-Home Audio</a>
+                    <a href="#solutions">Climate Control</a>
+                    <a href="#solutions">Security</a>
+                    <a href="#solutions">Networking</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <a href="#about">Our Process</a>
+                    <a href="#spaces">Portfolio</a>
+                    <a href="#contact">Contact</a>
+                    <a href="#">Careers</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Service Areas</h4>
+                    <a href="#">Charlotte</a>
+                    <a href="#">Raleigh-Durham</a>
+                    <a href="#">Asheville</a>
+                    <a href="#">Wilmington</a>
+                    <a href="#">Winston-Salem</a>
+                    <a href="#">Outer Banks</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Avat Home Automation. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M10 16V4M4 10L10 4L16 10"/>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
